@@ -24,12 +24,11 @@ jobs:
           gradle-version: '8.6'
 
       - name: Build mod
-        working-directory: paidhouse
         run: gradle build --no-daemon
 
       - name: Upload mod JAR
         uses: actions/upload-artifact@v4
         with:
           name: paidhouse-mod
-          path: paidhouse/build/libs/paidhouse-1.0.0.jar
+          path: build/libs/*.jar
           if-no-files-found: error
