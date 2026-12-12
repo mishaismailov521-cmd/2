@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "paidhouse",
+  "version": "${version}",
+  "name": "Платный Дом",
+  "description": "Шоу «Платный дом»: ведущий, 4 участника, челленджи, рулетка, магазин, путь к миллиону долларов.",
+  "authors": ["PaidHouse"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.paidhouse.PaidHouse"],
+    "client": ["com.paidhouse.client.PaidHouseClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
